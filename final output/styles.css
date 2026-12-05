@@ -383,18 +383,26 @@ img {
 .vibe-slider-wrap {
   position: relative;
   border-radius: 10px;
-  overflow: hidden;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
   border: 1px solid var(--border-hairline);
   background: var(--bg-velvet);
 }
 
+.vibe-slider-wrap::-webkit-scrollbar {
+  display: none;
+}
+
 .vibe-slides {
   display: flex;
-  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .vibe-slide {
   min-width: 100%;
+  scroll-snap-align: start;
   position: relative;
   height: 430px;
 }
@@ -459,17 +467,25 @@ img {
 
 /* Horizontal Dish Slider */
 .dish-slider-viewport {
-  overflow: hidden;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.dish-slider-viewport::-webkit-scrollbar {
+  display: none;
 }
 
 .dish-slider-track {
   display: flex;
   gap: 18px;
-  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .dish-slide-card {
   flex: 0 0 280px;
+  scroll-snap-align: start;
   background: var(--bg-velvet);
   border: 1px solid var(--border-hairline);
   border-radius: 10px;
@@ -714,17 +730,25 @@ input[type="date"]::-webkit-calendar-picker-indicator {
 
 /* Instagram Reels Horizontal Slider */
 .reels-viewport {
-  overflow: hidden;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.reels-viewport::-webkit-scrollbar {
+  display: none;
 }
 
 .reels-track {
   display: flex;
   gap: 18px;
-  transition: transform 0.45s ease;
 }
 
 .reel-card {
   flex: 0 0 230px;
+  scroll-snap-align: start;
   border-radius: 10px;
   overflow: hidden;
   border: 1px solid var(--border-hairline);
@@ -798,17 +822,25 @@ input[type="date"]::-webkit-calendar-picker-indicator {
 
 /* Sliding Reviews Carousel */
 .reviews-viewport {
-  overflow: hidden;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.reviews-viewport::-webkit-scrollbar {
+  display: none;
 }
 
 .reviews-track {
   display: flex;
   gap: 20px;
-  transition: transform 0.45s ease;
 }
 
 .review-slide {
   flex: 0 0 calc(50% - 10px);
+  scroll-snap-align: start;
   background: var(--bg-velvet);
   border: 1px solid var(--border-hairline);
   border-radius: 10px;

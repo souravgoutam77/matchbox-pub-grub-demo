@@ -15,8 +15,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 1. Real Nightlife Photo Slider
+  // 1. Real Nightlife Photo Slider (Touch-swipe + Arrow buttons)
   const vibeSlides = document.getElementById('vibeSlides');
+  const vibeWrap = vibeSlides?.parentElement;
   const vibeCaptions = [
     { title: 'Wood-Furnished Club Floor', tag: 'Hauz Khas Village • 3rd Floor' },
     { title: 'Late-Night Bar & DJ Energy', tag: 'Live Sets & Craft Cocktails' },
@@ -25,7 +26,6 @@ document.addEventListener('DOMContentLoaded', () => {
     { title: 'Karaoke & Live Acoustics', tag: 'Weekly Gigs at Matchbox' }
   ];
   const realPhotos = (data.ambienceImages || []).slice(0, 5);
-  let vibeIdx = 0;
 
   if (vibeSlides && realPhotos.length) {
     vibeSlides.innerHTML = realPhotos
@@ -46,28 +46,33 @@ document.addEventListener('DOMContentLoaded', () => {
       })
       .join('');
 
-    const updateVibe = () => {
-      vibeSlides.style.transform = `translateX(-${vibeIdx * 100}%)`;
-    };
     document.getElementById('vibePrev')?.addEventListener('click', () => {
-      vibeIdx = (vibeIdx - 1 + realPhotos.length) % realPhotos.length;
-      updateVibe();
+      if (!vibeWrap) return;
+      if (vibeWrap.scrollLeft <= 10) {
+        vibeWrap.scrollTo({ left: vibeWrap.scrollWidth, behavior: 'smooth' });
+      } else {
+        vibeWrap.scrollBy({ left: -vibeWrap.clientWidth, behavior: 'smooth' });
+      }
     });
     document.getElementById('vibeNext')?.addEventListener('click', () => {
-      vibeIdx = (vibeIdx + 1) % realPhotos.length;
-      updateVibe();
+      if (!vibeWrap) return;
+      if (vibeWrap.scrollLeft + vibeWrap.clientWidth >= vibeWrap.scrollWidth - 10) {
+        vibeWrap.scrollTo({ left: 0, behavior: 'smooth' });
+      } else {
+        vibeWrap.scrollBy({ left: vibeWrap.clientWidth, behavior: 'smooth' });
+      }
     });
   }
 
-  // 2. Kitchen & Bar Horizontal Dish Slider
+  // 2. Kitchen & Bar Horizontal Dish Slider (Touch-swipe + Arrow buttons)
   const dishTrack = document.getElementById('dishSliderTrack');
+  const dishViewport = dishTrack?.parentElement;
   const featuredDishes = [
     { title: 'Steaming Tibetan Momos & Tandoor', price: '₹325+', image: 'assets/images/menu-momos-tandoori.jpg' },
     { title: 'Wood-Fired Pizza & Smoked Pours', price: '₹659+', image: 'assets/images/menu-pizza-cocktail.jpg' },
     { title: 'Signature Craft Cocktails', price: 'Happy Hours 12–9 PM', image: 'assets/images/hero-cocktail.jpg' },
     ...(data.menuItems || []).filter((i) => i.image).slice(0, 8)
   ];
-  let dishOffset = 0;
 
   if (dishTrack && featuredDishes.length) {
     dishTrack.innerHTML = featuredDishes
@@ -84,26 +89,24 @@ document.addEventListener('DOMContentLoaded', () => {
       )
       .join('');
 
-    const updateDishSlider = () => {
-      const card = dishTrack.querySelector('.dish-slide-card');
-      const step = card ? card.offsetWidth + 18 : 298;
-      dishTrack.style.transform = `translateX(-${dishOffset * step}px)`;
-    };
     document.getElementById('dishPrev')?.addEventListener('click', () => {
-      dishOffset = Math.max(0, dishOffset - 1);
-      updateDishSlider();
+      if (!dishViewport) return;
+      dishViewport.scrollBy({ left: -298, behavior: 'smooth' });
     });
     document.getElementById('dishNext')?.addEventListener('click', () => {
-      const maxOffset = Math.max(0, featuredDishes.length - 3);
-      dishOffset = dishOffset >= maxOffset ? 0 : dishOffset + 1;
-      updateDishSlider();
+      if (!dishViewport) return;
+      if (dishViewport.scrollLeft + dishViewport.clientWidth >= dishViewport.scrollWidth - 10) {
+        dishViewport.scrollTo({ left: 0, behavior: 'smooth' });
+      } else {
+        dishViewport.scrollBy({ left: 298, behavior: 'smooth' });
+      }
     });
   }
 
-  // 3. Instagram Reels Horizontal Slider
+  // 3. Instagram Reels Horizontal Slider (Touch-swipe + Arrow buttons)
   const reelsTrack = document.getElementById('reelsTrack');
+  const reelsViewport = reelsTrack?.parentElement;
   const reels = data.instagramReels || [];
-  let reelOffset = 0;
 
   if (reelsTrack && reels.length) {
     reelsTrack.innerHTML = reels
@@ -124,24 +127,24 @@ document.addEventListener('DOMContentLoaded', () => {
       )
       .join('');
 
-    const updateReels = () => {
-      reelsTrack.style.transform = `translateX(-${reelOffset * 248}px)`;
-    };
     document.getElementById('reelsPrev')?.addEventListener('click', () => {
-      reelOffset = Math.max(0, reelOffset - 1);
-      updateReels();
+      if (!reelsViewport) return;
+      reelsViewport.scrollBy({ left: -248, behavior: 'smooth' });
     });
     document.getElementById('reelsNext')?.addEventListener('click', () => {
-      const maxOffset = Math.max(0, reels.length - 3);
-      reelOffset = reelOffset >= maxOffset ? 0 : reelOffset + 1;
-      updateReels();
+      if (!reelsViewport) return;
+      if (reelsViewport.scrollLeft + reelsViewport.clientWidth >= reelsViewport.scrollWidth - 10) {
+        reelsViewport.scrollTo({ left: 0, behavior: 'smooth' });
+      } else {
+        reelsViewport.scrollBy({ left: 248, behavior: 'smooth' });
+      }
     });
   }
 
-  // 4. Auto-Sliding Google Reviews Carousel
+  // 4. Auto-Sliding & Touch-Swipeable Google Reviews Carousel
   const reviewsTrack = document.getElementById('reviewsTrack');
+  const revViewport = reviewsTrack?.parentElement;
   const reviews = data.reviews || [];
-  let revIdx = 0;
 
   if (reviewsTrack && reviews.length) {
     reviewsTrack.innerHTML = reviews
@@ -156,29 +159,36 @@ document.addEventListener('DOMContentLoaded', () => {
       )
       .join('');
 
-    const updateRev = () => {
+    const getStep = () => {
       const card = reviewsTrack.querySelector('.review-slide');
-      const step = card ? card.offsetWidth + 20 : 400;
-      reviewsTrack.style.transform = `translateX(-${revIdx * step}px)`;
+      return card ? card.offsetWidth + 20 : 340;
     };
 
     const nextRev = () => {
-      revIdx = revIdx >= reviews.length - 1 ? 0 : revIdx + 1;
-      updateRev();
+      if (!revViewport) return;
+      if (revViewport.scrollLeft + revViewport.clientWidth >= revViewport.scrollWidth - 10) {
+        revViewport.scrollTo({ left: 0, behavior: 'smooth' });
+      } else {
+        revViewport.scrollBy({ left: getStep(), behavior: 'smooth' });
+      }
     };
 
     let revTimer = setInterval(nextRev, 4200);
-    const revViewport = reviewsTrack.parentElement;
     if (revViewport) {
       revViewport.addEventListener('mouseenter', () => clearInterval(revTimer));
+      revViewport.addEventListener('touchstart', () => clearInterval(revTimer), { passive: true });
       revViewport.addEventListener('mouseleave', () => {
         revTimer = setInterval(nextRev, 4200);
       });
     }
 
     document.getElementById('revPrev')?.addEventListener('click', () => {
-      revIdx = revIdx <= 0 ? reviews.length - 1 : revIdx - 1;
-      updateRev();
+      if (!revViewport) return;
+      if (revViewport.scrollLeft <= 10) {
+        revViewport.scrollTo({ left: revViewport.scrollWidth, behavior: 'smooth' });
+      } else {
+        revViewport.scrollBy({ left: -getStep(), behavior: 'smooth' });
+      }
     });
     document.getElementById('revNext')?.addEventListener('click', nextRev);
   }
