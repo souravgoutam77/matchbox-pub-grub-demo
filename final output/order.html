@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Online — Matchbox Pub &amp; Grub | Hauz Khas Village</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .order-layout { display: grid; grid-template-columns: 1fr 330px; gap: 28px; align-items: start; padding: 32px 0 80px; }
+    .cart-panel { position: sticky; top: 92px; background: var(--bg-velvet); border: 1px solid var(--border-crimson); border-radius: 8px; padding: 22px; }
+    .cart-panel h3 { font-family: var(--font-serif); font-size: 28px; font-weight: 400; margin-bottom: 12px; }
+    .cart-items { display: flex; flex-direction: column; gap: 10px; max-height: 320px; overflow-y: auto; margin-bottom: 16px; }
+    .cart-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; padding-bottom: 8px; border-bottom: 1px solid var(--border-hairline); }
+    .qty-btn { background: rgba(255,255,255,0.08); color: var(--text-ivory); border: 1px solid var(--border-hairline); width: 24px; height: 24px; border-radius: 4px; cursor: pointer; }
+    .add-btn { padding: 6px 12px; border-radius: 4px; background: var(--bg-crimson); border: 1px solid var(--border-crimson); color: var(--text-ivory); font-size: 12px; cursor: pointer; align-self: flex-start; margin-top: 6px; }
+    .add-btn:hover { background: var(--bg-crimson-hover); }
+    @media (max-width: 900px) { .order-layout { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <div class="nav-left">
+        <a href="index.html" class="brand-wordmark">MATCHBOX PUB &amp; GRUB</a>
+        <span class="nav-divider"></span>
+        <ul class="nav-links">
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="index.html#vibe">The Vibe</a></li>
+          <li><a href="order.html" class="nav-order-tab">Order Online</a></li>
+        </ul>
+      </div>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-outline">&larr; Back to Home</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1 class="section-title">Order <em>Online</em></h1>
+      <p class="section-note" style="margin-top:8px;">Direct takeaway &amp; delivery order via WhatsApp from our Hauz Khas Village kitchen.</p>
+      <div class="menu-filter-bar">
+        <input id="searchInput" class="search-box" type="search" placeholder="Search momos, pizza, butter chicken..." />
+        <div class="tabs-row" id="catTabs"></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container order-layout">
+    <div class="large-menu-grid" id="orderGrid"></div>
+
+    <aside class="cart-panel">
+      <h3>Your Bag</h3>
+      <div class="cart-items" id="cartItems">
+        <p style="color:var(--text-muted); font-size:13px;">Your bag is empty.</p>
+      </div>
+      <div style="display:flex; justify-content:space-between; font-size:15px; margin-bottom:14px;">
+        <span>Subtotal</span>
+        <span id="cartTotal" style="color:var(--accent-gold);">&#8377;0</span>
+      </div>
+      <button id="checkoutBtn" class="btn btn-crimson" style="width:100%;">Send Order via WhatsApp</button>
+    </aside>
+  </main>
+
+  <script src="menu-data.js"></script>
+  <script>
+    const items = (window.MATCHBOX_DATA && window.MATCHBOX_DATA.menuItems) || [];
+    const categories = ['All', ...new Set(items.map((i) => i.category))];
+    let activeCat = 'All';
+    let query = '';
+    const cart = {};
+
+    const catTabs = document.getElementById('catTabs');
+    const orderGrid = document.getElementById('orderGrid');
+    const searchInput = document.getElementById('searchInput');
+    const cartItemsEl = document.getElementById('cartItems');
+    const cartTotalEl = document.getElementById('cartTotal');
+
+    catTabs.innerHTML = categories.slice(0, 8).map((c, idx) =>
+      `<button class="tab-pill ${idx === 0 ? 'active' : ''}" data-cat="${c}">${c}</button>`
+    ).join('');
+
+    catTabs.addEventListener('click', (e) => {
+      const btn = e.target.closest('.tab-pill');
+      if (!btn) return;
+      catTabs.querySelectorAll('.tab-pill').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = btn.dataset.cat;
+      render();
+    });
+
+    searchInput.addEventListener('input', (e) => {
+      query = e.target.value.toLowerCase();
+      render();
+    });
+
+    function parsePrice(p) { return parseInt(String(p).replace(/[^\d]/g, ''), 10) || 0; }
+
+    function render() {
+      const list = items.filter((i) => {
+        const mc = activeCat === 'All' || i.category === activeCat;
+        const mq = !query || i.title.toLowerCase().includes(query) || (i.description || '').toLowerCase().includes(query);
+        return mc && mq;
+      });
+      orderGrid.innerHTML = list.map((item) => `
+        <article class="large-dish-card">
+          <img src="${item.image || 'assets/images/swiggy_food/food_01.jpg'}" alt="${item.title}" loading="lazy" />
+          <div class="large-dish-body">
+            <div class="large-dish-top">
+              <h3>${item.title}</h3>
+              <span>${item.price}</span>
+            </div>
+            <p>${item.description || item.category}</p>
+            <button class="add-btn" onclick="addToCart(${item.id})">+ Add to Bag</button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    window.addToCart = (id) => {
+      const item = items.find((i) => i.id === id);
+      if (!item) return;
+      if (!cart[id]) cart[id] = { ...item, qty: 0 };
+      cart[id].qty += 1;
+      renderCart();
+    };
+
+    window.changeQty = (id, delta) => {
+      if (!cart[id]) return;
+      cart[id].qty += delta;
+      if (cart[id].qty <= 0) delete cart[id];
+      renderCart();
+    };
+
+    function renderCart() {
+      const entries = Object.values(cart);
+      if (!entries.length) {
+        cartItemsEl.innerHTML = '<p style="color:var(--text-muted); font-size:13px;">Your bag is empty.</p>';
+        cartTotalEl.textContent = '₹0';
+        return;
+      }
+      let total = 0;
+      cartItemsEl.innerHTML = entries.map((e) => {
+        const sub = parsePrice(e.price) * e.qty;
+        total += sub;
+        return `
+          <div class="cart-row">
+            <span style="flex:1;">${e.title}</span>
+            <div style="display:flex; align-items:center; gap:6px;">
+              <button class="qty-btn" onclick="changeQty(${e.id}, -1)">-</button>
+              <span>${e.qty}</span>
+              <button class="qty-btn" onclick="changeQty(${e.id}, 1)">+</button>
+            </div>
+            <span style="color:var(--accent-gold); min-width:50px; text-align:right;">₹${sub}</span>
+          </div>
+        `;
+      }).join('');
+      cartTotalEl.textContent = `₹${total}`;
+    }
+
+    document.getElementById('checkoutBtn').addEventListener('click', () => {
+      const entries = Object.values(cart);
+      if (!entries.length) return alert('Add at least one dish first.');
+      const lines = entries.map((e) => `${e.qty}x ${e.title} (${e.price})`).join('\n');
+      const total = cartTotalEl.textContent;
+      const msg = encodeURIComponent(`Hi Matchbox Pub & Grub! Online Order:\n${lines}\n\nEstimated Total: ${total}`);
+      window.open(`https://wa.me/919958592663?text=${msg}`, '_blank', 'noopener');
+    });
+
+    render();
+  </script>
+</body>
+</html>

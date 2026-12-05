@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Matchbox Pub &amp; Grub | Hauz Khas Village</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <div class="nav-left">
+        <a href="index.html" class="brand-wordmark">MATCHBOX PUB &amp; GRUB</a>
+        <span class="nav-divider"></span>
+        <ul class="nav-links">
+          <li><a href="menu.html" class="active">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="index.html#vibe">The Vibe</a></li>
+          <li><a href="index.html#reels">Reels</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="order.html" class="nav-order-tab">Order Online</a></li>
+        </ul>
+      </div>
+      <div class="nav-actions">
+        <a href="index.html#reserve" class="btn btn-outline">Book a Table</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">&#9776;</button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="order.html">Order Online</a>
+      <a href="index.html#reserve">Book a Table</a>
+    </div>
+  </header>
+
+  <section class="page-hero menu-page-hero">
+    <div class="container">
+      <h1 class="section-title">The <em>Kitchen &amp; Bar</em> Menu</h1>
+      <p class="section-note" style="margin-top:8px;">146+ dishes across House of Tibet, Tandoor, Wood-Fired Pizza, Burgers &amp; Mains.</p>
+      <div class="menu-filter-bar">
+        <input id="menuSearch" class="search-box" type="search" placeholder="Search dishes..." />
+        <div class="tabs-row" id="menuCatTabs"></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container" style="padding-top:28px;">
+    <div class="large-menu-grid" id="largeMenuGrid"></div>
+  </main>
+
+  <script src="menu-data.js"></script>
+  <script>
+    document.getElementById('mobileToggle')?.addEventListener('click', () => {
+      document.getElementById('mobileDrawer')?.classList.toggle('open');
+    });
+
+    const items = (window.MATCHBOX_DATA && window.MATCHBOX_DATA.menuItems) || [];
+    const cats = ['All', ...new Set(items.map((i) => i.category))];
+    let activeCat = 'All';
+    let q = '';
+
+    const tabsEl = document.getElementById('menuCatTabs');
+    const gridEl = document.getElementById('largeMenuGrid');
+    const searchEl = document.getElementById('menuSearch');
+
+    tabsEl.innerHTML = cats.map((c, idx) =>
+      `<button class="tab-pill ${idx === 0 ? 'active' : ''}" data-cat="${c}">${c}</button>`
+    ).join('');
+
+    tabsEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('.tab-pill');
+      if (!btn) return;
+      tabsEl.querySelectorAll('.tab-pill').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = btn.dataset.cat;
+      render();
+    });
+
+    searchEl.addEventListener('input', (e) => {
+      q = e.target.value.toLowerCase();
+      render();
+    });
+
+    function render() {
+      const list = items.filter((i) => {
+        const mc = activeCat === 'All' || i.category === activeCat;
+        const mq = !q || i.title.toLowerCase().includes(q) || (i.description || '').toLowerCase().includes(q);
+        return mc && mq;
+      });
+      const sorted = [...list.filter((i) => i.image), ...list.filter((i) => !i.image)];
+      gridEl.innerHTML = sorted.map((item) => `
+        <article class="large-dish-card">
+          <img src="${item.image || 'assets/images/swiggy_food/food_01.jpg'}" alt="${item.title}" loading="lazy" />
+          <div class="large-dish-body">
+            <div class="large-dish-top">
+              <h3>${item.title}</h3>
+              <span>${item.price}</span>
+            </div>
+            <p>${item.description || item.category}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+    render();
+  </script>
+</body>
+</html>

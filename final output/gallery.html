@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Matchbox Pub &amp; Grub | Hauz Khas Village</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <div class="nav-left">
+        <a href="index.html" class="brand-wordmark">MATCHBOX PUB &amp; GRUB</a>
+        <span class="nav-divider"></span>
+        <ul class="nav-links">
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="index.html#vibe">The Vibe</a></li>
+          <li><a href="index.html#reels">Reels</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="order.html" class="nav-order-tab">Order Online</a></li>
+        </ul>
+      </div>
+      <div class="nav-actions">
+        <a href="index.html#reserve" class="btn btn-outline">Book a Table</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">&#9776;</button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="order.html">Order Online</a>
+      <a href="index.html#reserve">Book a Table</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1 class="section-title">Real <em>Atmosphere</em> &amp; Grub</h1>
+      <p class="section-note" style="margin-top:8px;">Unfiltered photos from 3rd Floor, 9A Hauz Khas Village—interiors, rooftop, drinks, and kitchen.</p>
+      <div class="tabs-row" id="galTabs" style="margin-top:22px;">
+        <button class="tab-pill active" data-filter="all">All Real Photos</button>
+        <button class="tab-pill" data-filter="ambience">Ambience &amp; Rooftop</button>
+        <button class="tab-pill" data-filter="food">Food &amp; Drinks</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="gallery-masonry" id="galGrid"></div>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <img id="lightboxImg" src="" alt="Gallery full view" />
+  </div>
+
+  <script src="menu-data.js"></script>
+  <script>
+    document.getElementById('mobileToggle')?.addEventListener('click', () => {
+      document.getElementById('mobileDrawer')?.classList.toggle('open');
+    });
+
+    const data = window.MATCHBOX_DATA || {};
+    const ambience = (data.ambienceImages || []).map((s) => ({ src: s, type: 'ambience' }));
+    const food = [...(data.foodImages || []), ...(data.gmbImages || [])].map((s) => ({ src: s, type: 'food' }));
+    const allPhotos = [...ambience, ...food];
+
+    const grid = document.getElementById('galGrid');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+
+    function render(filter) {
+      const list = filter === 'all' ? allPhotos : allPhotos.filter((p) => p.type === filter);
+      grid.innerHTML = list.map((p, i) => `
+        <div class="gallery-tile" data-src="${p.src}">
+          <img src="${p.src}" alt="Matchbox real photo ${i + 1}" loading="lazy" />
+        </div>
+      `).join('');
+    }
+
+    document.getElementById('galTabs').addEventListener('click', (e) => {
+      const btn = e.target.closest('.tab-pill');
+      if (!btn) return;
+      document.querySelectorAll('#galTabs .tab-pill').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      render(btn.dataset.filter);
+    });
+
+    grid.addEventListener('click', (e) => {
+      const tile = e.target.closest('.gallery-tile');
+      if (!tile) return;
+      lightboxImg.src = tile.dataset.src;
+      lightbox.classList.add('open');
+    });
+
+    document.getElementById('lightboxClose').addEventListener('click', () => lightbox.classList.remove('open'));
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.classList.remove('open'); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') lightbox.classList.remove('open'); });
+
+    render('all');
+  </script>
+</body>
+</html>

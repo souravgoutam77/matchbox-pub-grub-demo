@@ -1,0 +1,10 @@
+{
+  "hosting": {
+    "public": "final output",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matchbox Pub &amp; Grub — Hauz Khas Village, New Delhi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Clean Editorial Header (No Circular Logo) -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <div class="nav-left">
+        <a href="index.html" class="brand-wordmark">MATCHBOX PUB &amp; GRUB</a>
+        <span class="nav-divider"></span>
+        <ul class="nav-links">
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="#vibe">The Vibe</a></li>
+          <li><a href="#reels">Reels</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="order.html" class="nav-order-tab">Order Online</a></li>
+        </ul>
+      </div>
+      <div class="nav-actions">
+        <a href="#reserve" class="btn btn-outline">Book a Table</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">&#9776;</button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="#vibe">The Vibe</a>
+      <a href="#reels">Instagram Reels</a>
+      <a href="order.html">Order Online</a>
+      <a href="#reserve">Book a Table</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1 class="hero-title">
+          Matchbox,<br />
+          <em>Refined</em>
+        </h1>
+        <p class="hero-sub">
+          Cocktails, DJ nights &amp; rooftop · 9A HKV
+        </p>
+        <div class="hero-ctas">
+          <a href="menu.html" class="btn btn-crimson">View Menu</a>
+          <a href="#reserve" class="btn btn-outline">Book a Table</a>
+        </div>
+        <div class="hero-stats">
+          <span><strong>4.0&#9733;</strong> Google</span>
+          <span><strong>4.1&#9733;</strong> Zomato</span>
+          <span><strong>12 PM–12 AM</strong> Daily</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-arc-frame">
+          <img src="assets/images/hero-cocktail.jpg" alt="Matchbox Pub and Grub Craft Cocktail" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Real Nightlife & Rooftop Photo Slider -->
+  <section id="vibe" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Inside <em>Matchbox</em></h2>
+        </div>
+        <div class="slider-controls">
+          <button class="icon-btn" id="vibePrev" aria-label="Previous photo">&larr;</button>
+          <button class="icon-btn" id="vibeNext" aria-label="Next photo">&rarr;</button>
+        </div>
+      </div>
+
+      <div class="vibe-slider-wrap">
+        <div class="vibe-slides" id="vibeSlides"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature Kitchen & Bar (Horizontal Dish Slider + Editorial List) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Kitchen <em>&amp; Bar</em></h2>
+        </div>
+        <div class="slider-controls">
+          <button class="icon-btn" id="dishPrev" aria-label="Previous dishes">&larr;</button>
+          <button class="icon-btn" id="dishNext" aria-label="Next dishes">&rarr;</button>
+        </div>
+      </div>
+
+      <div class="dish-slider-viewport">
+        <div class="dish-slider-track" id="dishSliderTrack"></div>
+      </div>
+
+      <div class="editorial-list" style="margin-top:32px;">
+        <div class="editorial-item">
+          <div>
+            <h3>House of Tibet Momos</h3>
+            <p>steamed, kothey, spicy jhol broth</p>
+          </div>
+          <span class="price-tag">&#8377;325+</span>
+        </div>
+        <div class="editorial-item">
+          <div>
+            <h3>Tandoori Platters</h3>
+            <p>chargrilled tikka, seekh, smoky chaap</p>
+          </div>
+          <span class="price-tag">&#8377;659+</span>
+        </div>
+        <div class="editorial-item">
+          <div>
+            <h3>Wood-Fired Pizza</h3>
+            <p>four cheese, pepperoni, paneer tikka</p>
+          </div>
+          <span class="price-tag">&#8377;659+</span>
+        </div>
+        <div class="editorial-item">
+          <div>
+            <h3>Craft Cocktails &amp; Bar</h3>
+            <p>house pours, happy hours till 9 pm</p>
+          </div>
+          <span class="price-tag">&#8377;2,000 / two</span>
+        </div>
+      </div>
+      <div style="margin-top:26px; display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="menu.html" class="btn btn-crimson">Explore Full Menu &rarr;</a>
+        <a href="order.html" class="btn btn-outline">Order Online</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Setting & Private Tables (Exact Reference 2-Card Bottom Split) -->
+  <section id="reserve" class="section">
+    <div class="container setting-grid">
+      <a href="gallery.html" class="setting-card">
+        <img src="assets/images/swiggy_ambience/ambience_03.JPG" alt="Matchbox Pub and Grub Interior" />
+        <div class="setting-overlay">
+          <h3>The Setting</h3>
+          <p>Wood-furnished floor, DJ booth &amp; Deer Park rooftop. Tap to open Gallery &rarr;</p>
+        </div>
+      </a>
+
+      <div class="reserve-card">
+        <div>
+          <h3>Private Tables</h3>
+          <p>Reserve a rooftop or DJ-floor table for tonight.</p>
+        </div>
+        <form id="vipForm" class="reserve-form">
+          <div class="field-wrap">
+            <label for="guestName">Your Name</label>
+            <input id="guestName" type="text" placeholder="e.g. Rohan" required />
+          </div>
+          <div class="field-wrap">
+            <label for="guestPhone">Phone / WhatsApp</label>
+            <input id="guestPhone" type="tel" placeholder="+91 98765 43210" required />
+          </div>
+          <div class="field-wrap">
+            <label for="guestDate">Booking Date</label>
+            <input id="guestDate" type="date" required />
+          </div>
+          <div class="field-wrap">
+            <label for="guestTime">Arrival Time</label>
+            <select id="guestTime">
+              <option>7:00 PM</option>
+              <option>8:00 PM</option>
+              <option selected>9:00 PM</option>
+              <option>10:00 PM</option>
+              <option>11:00 PM</option>
+            </select>
+          </div>
+          <div class="field-wrap">
+            <label for="guestCount">Guests</label>
+            <select id="guestCount">
+              <option>2 Guests</option>
+              <option>4 Guests</option>
+              <option>6–10 Guests</option>
+              <option>10+ VIP / Party</option>
+            </select>
+          </div>
+          <div class="field-wrap">
+            <label for="guestSeating">Seating Zone</label>
+            <select id="guestSeating">
+              <option>DJ Floor / Indoor</option>
+              <option>Rooftop Terrace</option>
+              <option>Bar &amp; Sports Screen</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-crimson full">Make an Enquiry</button>
+        </form>
+        <div id="bookingStatus" class="booking-status"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram Reels Slider -->
+  <section id="reels" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Instagram <em>Reels</em></h2>
+        </div>
+        <div class="slider-controls">
+          <a href="https://www.instagram.com/MatchboxPub/" target="_blank" rel="noopener" style="font-size:13px; color:var(--text-muted); margin-right:8px;">@matchboxpub &rarr;</a>
+          <button class="icon-btn" id="reelsPrev" aria-label="Previous reels">&larr;</button>
+          <button class="icon-btn" id="reelsNext" aria-label="Next reels">&rarr;</button>
+        </div>
+      </div>
+      <div class="reels-viewport">
+        <div class="reels-track" id="reelsTrack"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What The Crowd Says (Sliding Reviews Carousel) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">What The <em>Crowd</em> Says</h2>
+        </div>
+        <div class="slider-controls">
+          <button class="icon-btn" id="revPrev" aria-label="Previous review">&larr;</button>
+          <button class="icon-btn" id="revNext" aria-label="Next review">&rarr;</button>
+        </div>
+      </div>
+      <div class="reviews-viewport">
+        <div class="reviews-track" id="reviewsTrack"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Matchbox Pub &amp; Grub</h4>
+          <p>Building 9A, 3rd Floor, Hauz Khas Village, Deer Park, New Delhi 110016</p>
+          <p>Mon – Sun: 12:00 PM – 12:00 AM</p>
+          <p>Happy Hours: 12:00 PM – 9:00 PM</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <a href="menu.html">Full Menu</a>
+          <a href="gallery.html">Real Photo Gallery</a>
+          <a href="order.html">Order Online</a>
+          <a href="#reserve">Book a Table</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="tel:+919958592663">+91 99585 92663</a>
+          <a href="mailto:matchboxcollabs@gmail.com">matchboxcollabs@gmail.com</a>
+          <a href="https://www.instagram.com/MatchboxPub/" target="_blank" rel="noopener">Instagram (@matchboxpub)</a>
+          <a href="https://www.zomato.com/ncr/matchbox-hauz-khas-village-new-delhi" target="_blank" rel="noopener">Zomato</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Matchbox Pub &amp; Grub, Hauz Khas Village.</span>
+        <span>A New Experience, Every Day</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-fab" href="https://wa.me/919958592663?text=Hi%20Matchbox%20Pub%20%26%20Grub!%20I'd%20like%20to%20book%20a%20table." target="_blank" rel="noopener">
+    WhatsApp Booking
+  </a>
+
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

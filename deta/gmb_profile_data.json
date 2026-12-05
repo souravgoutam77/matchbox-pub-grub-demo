@@ -1,0 +1,1530 @@
+{
+  "gmb_profile": {
+    "business_name": "Matchbox Pub & Grub",
+    "alternate_name": "मैचबॉक्स पब & ग्रब",
+    "category": "Pub",
+    "description": "Colourful wood-furnished pub venue with an international menu and a party atmosphere.",
+    "address": "Building 9A, 3rd floor, Hauz Khas Village, Deer Park, Hauz Khas, New Delhi, Delhi 110016",
+    "located_in": "Hauz Khas District Park",
+    "plus_code": "H53V+MP New Delhi, Delhi",
+    "phone": "098730 47109",
+    "website_url": "https://www.instagram.com/MatchboxPub/",
+    "reservation_url_listed_on_gmb": "https://www.eazydiner.com/delhi-ncr/matchbox-hauz-khas-village-110354",
+    "opening_hours": {
+      "regular": {
+        "Saturday": "12 PM–12 AM",
+        "Sunday": "12 PM–12 AM",
+        "Monday": "12 PM–12 AM",
+        "Tuesday": "12 PM–12 AM",
+        "Wednesday": "12 PM–12 AM",
+        "Thursday": "12 PM–12 AM",
+        "Friday": "12 PM–12 AM"
+      },
+      "brunch": {
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "1–11:30 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM"
+      }
+    },
+    "overall_rating": 4.0,
+    "total_review_count": 1906,
+    "rating_breakdown": {
+      "5_stars": 979,
+      "4_stars": 417,
+      "3_stars": 224,
+      "2_stars": 73,
+      "1_star": 213
+    },
+    "price_range": "₹2,000+ per person (Reported by 61 people)",
+    "attributes": {
+      "accessibility": [
+        "No wheelchair-accessible car park",
+        "No wheelchair-accessible entrance"
+      ],
+      "service_options": [
+        "Outdoor seating",
+        "Delivery",
+        "On-site services",
+        "Takeaway",
+        "Dine-in"
+      ],
+      "highlights": [
+        "Bar games",
+        "Great bar food",
+        "Great beer selection",
+        "Karaoke",
+        "Live music",
+        "Live performances",
+        "Rooftop seating",
+        "Good for watching sport"
+      ],
+      "offerings": [
+        "Alcohol",
+        "Arcade games",
+        "Beer",
+        "Cocktails",
+        "Dancing",
+        "Food",
+        "Food at bar",
+        "Happy-hour drinks",
+        "Happy-hour food",
+        "Spirits",
+        "Wine"
+      ],
+      "dining_options": [
+        "Seating",
+        "Table service"
+      ],
+      "amenities": [
+        "Gender-neutral toilets",
+        "Restroom",
+        "Wi-Fi",
+        "Free Wi-Fi"
+      ],
+      "atmosphere": [
+        "Casual",
+        "Cozy",
+        "Trendy"
+      ],
+      "crowd": [
+        "Groups",
+        "LGBTQ+ friendly"
+      ],
+      "planning": [
+        "Reservations required",
+        "Accepts reservations"
+      ],
+      "payments": [
+        "Credit cards",
+        "Debit cards",
+        "Google Pay",
+        "NFC mobile payments"
+      ],
+      "parking": [
+        "Paid parking lot"
+      ]
+    }
+  },
+  "gmb_menu": {
+    "overview_highlights": [
+      {
+        "name": "Creamy White Chicken and Spinach Lasagna",
+        "popular": true
+      },
+      {
+        "name": "Sesame Honey Chilli Potato",
+        "popular": true
+      },
+      {
+        "name": "Buttery Lemon Grilled Fish",
+        "popular": true
+      },
+      {
+        "name": "Chilli Corn",
+        "popular": true
+      },
+      {
+        "name": "Veg Tandoori Platter",
+        "popular": true
+      },
+      {
+        "name": "Peanut Chaat",
+        "popular": true
+      },
+      {
+        "name": "Chicken Wings",
+        "popular": false
+      },
+      {
+        "name": "Mojito",
+        "popular": false
+      },
+      {
+        "name": "Nachos",
+        "popular": false
+      },
+      {
+        "name": "Tequila Sunrise",
+        "popular": false
+      },
+      {
+        "name": "Chicken Lasagna",
+        "popular": false
+      },
+      {
+        "name": "Beer Tower",
+        "popular": false
+      },
+      {
+        "name": "Potato Wedges",
+        "popular": false
+      },
+      {
+        "name": "Margaritas",
+        "popular": false
+      },
+      {
+        "name": "Kingfisher Ultra",
+        "popular": false
+      },
+      {
+        "name": "Pork Chili",
+        "popular": false
+      },
+      {
+        "name": "Truffle Cake",
+        "popular": false
+      },
+      {
+        "name": "Seasoned Chips with Tomato Sauce",
+        "popular": false
+      },
+      {
+        "name": "Aglio Olio Pasta",
+        "popular": false
+      },
+      {
+        "name": "Summer Hummer and Strawberry Shake in Drinks",
+        "popular": false
+      }
+    ],
+    "overview_image_urls": [
+      {
+        "label": "Photo 1 of 12",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJRLZ4-kiriPdXi_5uic6LQJ0yWI0Tmxo6KdWHCumJ3LGUVR_XCkO4IjwhFKr28XR4z4CpSEeRfKgLlG2eoqOnEcLIvmLN2vkb30_7lvS9VOO0WPoSHbv2d3k5GPOeiOZPg3XgXkQtCMM=w112-h112-p-k-no"
+      },
+      {
+        "label": "Photo 2 of 12",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkw0tkYelszfQug9cgWvoOuRPQOCPcLcQPKPzTVUBbRMuhrx678Pvj2VqdHDqziGlhoed2h9cXWIO2mUsXN-jeLqEeRnkYBKu3_fz3UO1fY1_ZGoVdaY1OFJaUQMw5TW3ZKl1rhLdD2Co=w112-h112-p-k-no"
+      },
+      {
+        "label": "Photo 3 of 12",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe-1TMJXJkg2EmU-uHyTB1anMPMPHzaHQoykoNmW4DZDuMDtxc64VYoiwHrFFQ5PIlkv3ZTs7U_DQYamxZelZ2dTJeBsRU4WY2g_gzRIkRJlKn6GasIp_SCxz8MlRM2Xmwr99vfMcqPV4YD=w112-h112-p-k-no"
+      },
+      {
+        "label": "Photo 4 of 12",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcLo6Ax3Wrs51NBq6a4Gdg_5RdiRJLE0jS-5Lkiq4LUfgQOYhk-rpqDEHeMuwcNSMjpl2mTPDSD7IPG5SXOUWqL2zHjJ6CWwmtUgZWNSjdR0s9UPvCGFtKHfYQvIT_UazYw3va9tZKxGkub=w112-h112-p-k-no"
+      },
+      {
+        "label": "Creamy White Chicken and Spinach Lasagna",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWLU4AT3ND_tcdvTpLS834YES6T_fWVMdOrrwMNLNzXGRBNb3IBfEEb1n4Lxc5gHTjv6aVWvvoauhXQ7TjeYurjwJWZ4EL2FWBq2MUHq4v23liIgFftA2ZmyspUH0z_lHUi9kdJg=w172-h224-p-k-no"
+      },
+      {
+        "label": "Sesame Honey Chilli Potato",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6x4oTvFhsrIeKxpbPc2ZqW8OlWaKuiZBmXpNIlz8_hciufzzK-Xt7tZscb9M8-WTeV_BA5EFFQApeyoAeO-mKF1jh1eeVmr4nC0xawbMPp94cWYDF-lHQwrZbsG-XzBJGLjXQ=w172-h224-p-k-no"
+      },
+      {
+        "label": "Buttery Lemon Grilled Fish",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdaUAB37HKATx2vbhxLreyVlP1dyodGkDlI3Y6if5-pQwnVvSZRp6BirMN9TgjljR-fKoTPZrMIrirJAeMTw24jwhAJDpnvbCiIM4Y1lXZugkH9vKjP9AYo5pTzKtGtkZx6KI5KQDwisXs=w172-h224-p-k-no"
+      },
+      {
+        "label": "Chilli Corn",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe38nnOOB1Xsjt5wO2pKZooFPSN9sbuf9vGvvnqE3PK_wkQtcHDanDw5BDfWKxVuSrVllYvmdiACQ3geILtUdjyzZ-LpOZ9cXcFLskiC8_wvVg1TQLctvTWvzUfDTxV6JhSyORlog=w172-h224-p-k-no"
+      },
+      {
+        "label": "Veg Tandoori Platter",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeVxGR66547seKgTws_c0205Y3CXqOKsX5YWd1c6ijhXFkKeJoK_Y9_XgLJa_JfHDgG5xzo0Il5_WeohotCh-wgTg1dCyIDgZSKaKRuwgaA-EVYGDM3adXvxGVq07ltzl4EHoht=w172-h224-p-k-no"
+      },
+      {
+        "label": "Peanut Chaat",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfgQwQZTg8SYIQ716gvYSRjsw6umgcWlRp3lok57apk9y2tDBpl1ooLjSf5WShXqyQx7EDpZED0YVOy1If9ZbYJUsFX66Z0dSlfhM7RPI974j_ZI_3IpdKbyRBNg6wxcKUVqtOVUV6NL7_0=w172-h224-p-k-no"
+      },
+      {
+        "label": "Chicken Wings",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJl-4HGSRRdWDBIbCb16XsUuDWam0xVNV7xmlTolSYAuSx5CkPS31NR1RwmNjIHbZPknKBQCJhFW-HS8nTIh10rsGcxNKUVyW1tdTErTr-u1PbIOpj8lL1e3RGI4HHx5gj_Aas_A=w172-h224-p-k-no"
+      },
+      {
+        "label": "Mojito",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdiZ_ETw-sxjgR5fvTr0M4bpUNJOA0CoTAasV7a5lTOwFL84D1jdppR7WFds-8hhVwSikedqelP1_80FNplcIXnF1MsjLtBR-PcDvJbwigNhBYNAOPbXXRo0mr-BhQ7idF_bziLSQ=w172-h224-p-k-no"
+      },
+      {
+        "label": "Nachos",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5dNCV65PBwrh5ZczSGFSQLVZ93qEFYPREzZq0psKMESOjRSB5pTRFrRX8b2EKR5R735TaP7AnxbXGTwJOmitjWe7Cxnybx1SnGVEwwr3nA5qpNIgwwK9C_FYW-E_FQfplE-yD1Q=w172-h224-p-k-no"
+      },
+      {
+        "label": "Tequila Sunrise",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFGE4lD-44zYVRD6x9wyH21eYQU1h2PGjoge0OLqkaNiEeeqTVYF00dsYD0PXAhFnK2CHy6STDAv8Mf5xE79CI-nQHWJ4BjrrG48QF-WI068-aBiMxEP9hE_3qKnh-lsXixE05=w172-h224-p-k-no"
+      },
+      {
+        "label": "Chicken Lasagna",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd8L6HSOE2NjbephhGD_jiY2tV0CW2h7W7Wq_8s_R-X8jzIt46UjwRGjR8daRlblrptJFMDujaD2bRTOPrrruQAhcgB-k5f5Ch2WUuQIJYdc9BN5K4ceKiYkRn5zyGMJgfnb4M3WQ=w172-h224-p-k-no"
+      },
+      {
+        "label": "Beer Tower",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe1gQJ68v6U0xyk5mWOWYkPuw_w3WPGyZonbrwVjuvNHcNf-myIbOjtgbhhq5H4kA7UgJMi1blsyVnm4CZjVBq0c4hL17Q69yt_Il4gyqu-7BRpFf_F2bp7-BWdlx5FSHrXDCQ=w172-h224-p-k-no"
+      },
+      {
+        "label": "Potato Wedges",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBkbrFBcdE4P6GNAMDzIAofKMa37gNzLiL2WqRjYv9arAUW3cMVF7-Q8C-0FFG_MOVhNRwPOKoehw8ycm_2Z5TfhH0-Nd0oR5n8oboxpVUBl0Ey9LN9mhmHmqjwrjuASRmkzzMdQ=w172-h224-p-k-no"
+      },
+      {
+        "label": "Margaritas",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_PCMs2dDNLb98mQSgBOEhJfNraCCHt8Xh15Dja5rloqoY5NmR-nyvhe_UAk3LiX9AS_PLhQYoW2pALEJSTKbnaM7i_GGx9oyOnYOYa5XUtMh8503Hc3CZNjdSiMxKlSOqV_c=w172-h224-p-k-no"
+      },
+      {
+        "label": "Kingfisher Ultra",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQmJYSikJmWDKL1BajbLqhZpwAumki8xiEWX3h5Mox_P-ftTP4S730-wMh2GrBJcvJNthzTHtZxIc-qOjEuVPK4gdM4QreHwQ4RYmmENSwblkXC9jBxss43Ok1EVA71jiXnQ0=w172-h224-p-k-no"
+      },
+      {
+        "label": "Pork Chili",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLciN0lEhBN5zVNEiypyo6fPhzTDqtgJ6d99jF1rbCvhxiZ7_Zy8xZCYssvp3D9mc7B-33nY4IK-1OKyMGtuSzuvgEVxRH9HP35xfvb54UbCD42QEQRYmFvcGCLIWgX4iMY1FNtMbg=w172-h224-p-k-no"
+      },
+      {
+        "label": "Truffle Cake",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5DcGpGhCz3wTBwmlwvHOKhwf6m3dj7BJ8yPV3ICLMqTgehWIrNhoY4CgHecvsvwa_-6Sin6PvV2cwtF3vcLWl97RR1z0pnD9wj5L3r_0xLNDmbf9tn1yPxeo9ryyrK4l3nlzp=w172-h224-p-k-no"
+      },
+      {
+        "label": "Seasoned Chips with Tomato Sauce",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfMZMPhiCRxeMoOebmEkmXjOvZkIP2O0QuY-G8qCAY0F85Dv9m6vLJQnOx2HHGzjFa6dp3w5aBaF8k_XTtAFIfP2DIj6cQZuuWdi5iyuAcvNG21eOxF4C7xd6hpT8qkoPG0GhWbVG1ugcE=w172-h224-p-k-no"
+      },
+      {
+        "label": "Aglio Olio Pasta",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeO16p-a4PUJC4LmPZVU8Sudb_DzEOIMIXCIVIaqsW054C2WnS5jflUFrRwoGB1mAywjDBd0yADHkn76tCWu3xEzONteU3Z-AqpYT54eIQyARGw6q2Nw906Rk24Q1jvhS1zOXGH=w172-h224-p-k-no"
+      },
+      {
+        "label": "Summer Hummer and Strawberry Shake in Drinks",
+        "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTzLQZ06yPmXzv6eIqd0lJN95i0zwyxcBywG3VcHFC-IZrgpxq4g73VDGufgqh8h58_FoN13rFTdhQhPc_xkhJZJswFjtu9S7NVTb9UJ5X5p5sQdJ-2eyhz_En8Ph8ps023jCmMQ=w172-h224-p-k-no"
+      }
+    ],
+    "categories": {
+      "Breads": [
+        {
+          "name": "Plain Naan",
+          "description": "Soft, freshly baked naan cooked in a traditional tandoor.",
+          "price": "₹139.00",
+          "image_url": null
+        },
+        {
+          "name": "Butter Naan",
+          "description": "Classic tandoori naan brushed generously with butter.",
+          "price": "₹199.00",
+          "image_url": null
+        },
+        {
+          "name": "Garlic Naan",
+          "description": "Soft naan topped with aromatic garlic and herbs.",
+          "price": "₹209.00",
+          "image_url": null
+        },
+        {
+          "name": "Cheese Naan",
+          "description": "Tandoori naan stuffed with cheese.",
+          "price": "₹225.00",
+          "image_url": null
+        },
+        {
+          "name": "Stuffed Naan",
+          "description": "Fresh naan stuffed with a flavourful spiced filling.",
+          "price": "₹225.00",
+          "image_url": null
+        },
+        {
+          "name": "Tandoori Roti",
+          "description": "Two whole wheat flatbread cooked in a traditional tandoor.",
+          "price": "₹150.00",
+          "image_url": null
+        },
+        {
+          "name": "Butter Roti",
+          "description": "Two Tandoori whole wheat roti finished with butter.",
+          "price": "₹150.00",
+          "image_url": null
+        },
+        {
+          "name": "Laccha Paratha",
+          "description": "Two layered flaky parathas cooked until golden and crisp.",
+          "price": "₹139.00",
+          "image_url": null
+        },
+        {
+          "name": "Mirch Paratha",
+          "description": "Two spiced parathas infused with green chilli flavors.",
+          "price": "₹139.00",
+          "image_url": null
+        },
+        {
+          "name": "Aloo Paratha",
+          "description": "Two parathas stuffed with seasoned mashed potatoes.",
+          "price": "₹169.00",
+          "image_url": null
+        },
+        {
+          "name": "Hari Mirch Ka Paratha",
+          "description": "Two flaky parathas packed with fresh green chilli spice.",
+          "price": "₹169.00",
+          "image_url": null
+        },
+        {
+          "name": "Stuffed Paratha",
+          "description": "Two parathas filled with a delicious savory stuffing.",
+          "price": "₹199.00",
+          "image_url": null
+        }
+      ],
+      "Rice": [
+        {
+          "name": "Plain Rice",
+          "description": "Steamed long-grain rice served fluffy and fragrant.",
+          "price": "₹359.00",
+          "image_url": null
+        },
+        {
+          "name": "Jeera Rice",
+          "description": "Basmati rice tempered with roasted cumin seeds.",
+          "price": "₹395.00",
+          "image_url": null
+        },
+        {
+          "name": "Pea Pulao",
+          "description": "Fragrant Basmati rice cooked with green peas and mild spices.",
+          "price": "₹449.00",
+          "image_url": null
+        },
+        {
+          "name": "Chicken Pulao",
+          "description": "Aromatic rice cooked with tender chicken and spices.",
+          "price": "₹659.00",
+          "image_url": null
+        },
+        {
+          "name": "Veg Biryani",
+          "description": "Flavorful vegetable biryani served with cooling raita.",
+          "price": "₹465.00",
+          "image_url": null
+        },
+        {
+          "name": "Dumpukht Biryani",
+          "description": null,
+          "price": "₹737.00",
+          "image_url": null
+        }
+      ],
+      "Indian Main Course": [
+        {
+          "name": "Yellow Dal Tadka",
+          "description": "Yellow lentils tempered with aromatic Indian spices. [Full portion]",
+          "price": "₹467.00",
+          "image_url": null
+        },
+        {
+          "name": "Dal Makhani",
+          "description": "Creamy black lentils slow-cooked with butter and spices. [Full Portion]",
+          "price": "₹495.00",
+          "image_url": null
+        },
+        {
+          "name": "Chilli Paneer",
+          "description": "Crispy paneer tossed in a spicy Indo-Chinese sauce. [Full Portion]",
+          "price": "₹495.00",
+          "image_url": null
+        },
+        {
+          "name": "Shahi Paneer",
+          "description": "Rich cottage cheese curry in a royal creamy gravy. [Full portion]",
+          "price": "₹539.00",
+          "image_url": null
+        },
+        {
+          "name": "Paneer Lababdar",
+          "description": "Paneer cooked in a rich tomato and cashew gravy. [Full portion]",
+          "price": "₹539.00",
+          "image_url": null
+        },
+        {
+          "name": "Kadhai Paneer",
+          "description": "Paneer tossed with peppers in a spicy Kadhai Masala. [Full portion]",
+          "price": "₹539.00",
+          "image_url": null
+        },
+        {
+          "name": "Veg Jalfrezi",
+          "description": "Mixed vegetables stir-fried with tangy Indian spices. [Full Portion]",
+          "price": "₹539.00",
+          "image_url": null
+        },
+        {
+          "name": "Navaratan Korma",
+          "description": "[Full]",
+          "price": "₹584.00",
+          "image_url": null
+        },
+        {
+          "name": "Mutton Rogan Josh",
+          "description": "Juicy mutton cooked to perfection in a rich, aromatic Kashmiri-style curry. [Full Portion]",
+          "price": "₹674.00",
+          "image_url": null
+        },
+        {
+          "name": "Kadhai Chicken",
+          "description": "A classic North Indian favorite featuring chicken, capsicum and robust kadhai spices. [Full Portion]",
+          "price": "₹629.00",
+          "image_url": null
+        },
+        {
+          "name": "Butter Chicken",
+          "description": "A North Indian classic featuring tender chicken in a rich, mildly spiced buttery tomato sauce. [Full Portion]",
+          "price": "₹629.00",
+          "image_url": null
+        },
+        {
+          "name": "Chicken Lababdar",
+          "description": "Succulent chicken simmered in a velvety tomato and cashew gravy with traditional Indian spices. [Full Portion]",
+          "price": "₹629.00",
+          "image_url": null
+        },
+        {
+          "name": "Murgh Kali Mirch",
+          "description": "Tender chicken cooked in a creamy black pepper gravy, infused with aromatic spices. [Full portion]",
+          "price": "₹629.00",
+          "image_url": null
+        },
+        {
+          "name": "Bhuna Gosht",
+          "description": "Succulent mutton cooked on a slow flame with traditional spices and a robust gravy. [Full portion]",
+          "price": "₹629.00",
+          "image_url": null
+        }
+      ],
+      "Tandoori Starters": [
+        {
+          "name": "Classic Paneer Tikka",
+          "description": "Chunks of cottage cheese marinated in traditional Indian spices and yogurt, then grilled to perfection in a tandoor.",
+          "price": "₹475.00",
+          "image_url": null
+        },
+        {
+          "name": "Dahi Ke Kebab",
+          "description": "A popular vegetarian delicacy made with rich hung curd, herbs and mild spices.",
+          "price": "₹475.00",
+          "image_url": null
+        },
+        {
+          "name": "Tandoori Soya Chaap",
+          "description": "Juicy soya chaap marinated in a flavorful blend of yogurt and spices, then grilled in a traditional tandoor for a smoky finish.",
+          "price": "₹499.00",
+          "image_url": null
+        },
+        {
+          "name": "Tandoori Malai Broccoli",
+          "description": "Fresh broccoli florets marinated in a rich, creamy malai sauce and grilled in a traditional tandoor for a smoky finish.",
+          "price": "₹499.00",
+          "image_url": null
+        },
+        {
+          "name": "Veg Seekh Kebab",
+          "description": "Smoky tandoori kebabs made with seasoned vegetables and traditional Indian spices.",
+          "price": "₹495.00",
+          "image_url": null
+        },
+        {
+          "name": "Achari Paneer Tikka",
+          "description": "Smoky grilled paneer flavored with traditional Indian pickling spices and aromatic herbs.",
+          "price": "₹495.00",
+          "image_url": null
+        },
+        {
+          "name": "Hara Bhara Kebab",
+          "description": "Crispy vegetable kebabs made with spinach, peas and traditional Indian spices.",
+          "price": "₹495.00",
+          "image_url": null
+        },
+        {
+          "name": "Paneer Reshmi Kebab",
+          "description": "Tender cottage cheese marinated with cream, cheese and aromatic spices, then chargrilled to perfection.",
+          "price": "₹535.00",
+          "image_url": null
+        },
+        {
+          "name": "Tandoori Mushroom",
+          "description": "Fresh mushrooms coated in a flavorful tandoori marinade and chargrilled for a smoky finish.",
+          "price": "₹495.00",
+          "image_url": null
+        },
+        {
+          "name": "Fish Tikka",
+          "description": "Perfectly grilled fish tikka prepared with a traditional yogurt and spice marinade.",
+          "price": "₹585.00",
+          "image_url": null
+        },
+        {
+          "name": "Chicken Tikka",
+          "description": "A classic tandoori favorite featuring juicy chicken infused with smoky, spice-rich flavors.",
+          "price": "₹495.00",
+          "image_url": null
+        },
+        {
+          "name": "Chicken Achari Tikka",
+          "description": "Flavorful tandoori appetizer featuring chicken marinated in pickling spices and chargrilled to perfection.",
+          "price": "₹535.00",
+          "image_url": null
+        },
+        {
+          "name": "Tandoori Chicken",
+          "description": "Chicken on the bone marinated overnight in yogurt and spices, then grilled to perfection in a tandoor.",
+          "price": "₹599.00",
+          "image_url": null
+        },
+        {
+          "name": "Chicken Seekh Kebab",
+          "description": "A classic tandoori favorite featuring flavorful chicken seekh kebabs with a smoky aroma.",
+          "price": "₹645.00",
+          "image_url": null
+        },
+        {
+          "name": "Afghani Chicken",
+          "description": "One of North India's most-loved tandoori delicacies, packed with creamy, smoky flavors.",
+          "price": "₹599.00",
+          "image_url": null
+        },
+        {
+          "name": "Amritsari Fish Tikka",
+          "description": "A classic Amritsari delicacy featuring tender fish infused with bold spices and smoky flavors.",
+          "price": "₹645.00",
+          "image_url": null
+        },
+        {
+          "name": "Chicken Reshmi Kebab",
+          "description": "Juicy chicken pieces coated in a luxurious cream-based marinade and grilled until lightly charred.",
+          "price": "₹585.00",
+          "image_url": null
+        },
+        {
+          "name": "Chicken Ke Sholey",
+          "description": "A flavorful tandoori specialty featuring succulent chicken with smoky, spice-rich flavors.",
+          "price": "₹629.00",
+          "image_url": null
+        },
+        {
+          "name": "Ajwaini Fish Tikka",
+          "description": "Smoky tandoori fish marinated with aromatic carom seeds and authentic Indian spices.",
+          "price": "₹645.00",
+          "image_url": null
+        },
+        {
+          "name": "Tandoori Prawns",
+          "description": "Fresh prawns marinated in a flavorful Indian spice blend and cooked in a clay oven.",
+          "price": "₹849.00",
+          "image_url": null
+        }
+      ],
+      "Raita": [
+        {
+          "name": "Boondi Raita",
+          "description": "A classic Indian raita made with fresh yogurt, boondi and mild seasonings.",
+          "price": "₹339.00",
+          "image_url": null
+        },
+        {
+          "name": "Pineapple Raita",
+          "description": "Cool yogurt mixed with succulent pineapple chunks and mild seasonings.",
+          "price": "₹349.00",
+          "image_url": null
+        },
+        {
+          "name": "Kheera And Pudina Raita",
+          "description": "A classic Indian raita featuring fresh cucumber, mint and creamy yogurt.",
+          "price": "₹339.00",
+          "image_url": null
+        },
+        {
+          "name": "Mix Raita",
+          "description": "A classic raita made with fresh curd, crunchy vegetables and traditional seasonings.",
+          "price": "₹365.00",
+          "image_url": null
+        }
+      ],
+      "House Of Tibet": [
+        {
+          "name": "Aloo Momos",
+          "description": "[8 Pieces] A Himalayan delicacy of soft steamed momos filled with rich, buttery mashed potatoes, offering a comforting and flavourful bite.",
+          "price": "₹325.00",
+          "image_url": null
+        },
+        {
+          "name": "Veg Steamed Momos",
+          "description": "Soft steamed dumplings filled with a savory mix of fresh vegetables, served with a spicy house-made dip. [8 Pieces]",
+          "price": "₹325.00",
+          "image_url": null
+        },
+        {
+          "name": "Veg Kothey Momos",
+          "description": "Pan-fried momos filled with a savory mix of fresh vegetables, served with a spicy house-made dip. [8 Pieces]",
+          "price": "₹345.00",
+          "image_url": null
+        },
+        {
+          "name": "Veg Jhol Momos",
+          "description": "Steamed momos filled with a savory mix of fresh vegetables, served in a spicy and aromatic Tibetan-style jhol broth. [4 Pieces]",
+          "price": "₹345.00",
+          "image_url": null
+        },
+        {
+          "name": "Chicken Momos",
+          "description": "[8 Pieces] Soft steamed dumplings filled with a flavorful chicken meat stuffing and aromatic seasonings, served with a spicy house made dip.",
+          "price": "₹345.00",
+          "image_url": null
+        },
+        {
+          "name": "Pork Momos",
+          "description": "[8 Pieces] Momos filled with a flavorful pork meat stuffing and aromatic seasonings, served with a spicy house-made dip.",
+          "price": "₹365.00",
+          "image_url": null
+        },
+        {
+          "name": "Non Veg Jhol Momo",
+          "description": "Soft dumplings filled with seasoned meat and served with a tangy, spice-rich Tibetan jhol. [4 Pieces]",
+          "price": "₹365.00",
+          "image_url": null
+        },
+        {
+          "name": "Veg Street Style Noodles",
+          "description": "Perfectly wok-fired noodles with crunchy vegetables and rich umami flavours.",
+          "price": "₹359.00",
+          "image_url": null
+        },
+        {
+          "name": "Veg Chilli Garlic Noodles",
+          "description": "Wok-tossed noodles with fresh vegetables, roasted garlic, and a spicy chilli kick.",
+          "price": "₹389.00",
+          "image_url": null
+        },
+        {
+          "name": "Non Veg Chilli Garlic Noodles",
+          "description": "Wok-tossed noodles with tender meat, fresh vegetables, roasted garlic, and a spicy chilli kick.",
+          "price": "₹449.00",
+          "image_url": null
+        },
+        {
+          "name": "Mixed Noodles",
+          "description": "Wok-tossed noodles loaded with chicken, pork, prawns, fresh vegetables, and rich umami flavours.",
+          "price": "₹589.00",
+          "image_url": null
+        },
+        {
+          "name": "Wai Wai Sadeko",
+          "description": null,
+          "price": "₹289.00",
+          "image_url": null
+        },
+        {
+          "name": "Veg Fried Rice",
+          "description": "Fragrant rice wok-tossed with crisp vegetables and signature seasonings.",
+          "price": "₹375.00",
+          "image_url": null
+        },
+        {
+          "name": "Non Veg Fried Rice",
+          "description": "Fried rice tossed with meat, crisp vegetables and signature seasonings.",
+          "price": "₹439.00",
+          "image_url": null
+        }
+      ],
+      "All Day Breakfast": [
+        {
+          "name": "English Breakfast",
+          "description": "Bacon, sausage, eggs, mushrooms, tomato, toast and bean.",
+          "price": "₹645.00",
+          "image_url": null
+        },
+        {
+          "name": "Gym Breakfast",
+          "description": "A balanced breakfast of grilled chicken, boiled eggs, mashed potatoes, and broccoli.",
+          "price": "₹449.00",
+          "image_url": null
+        },
+        {
+          "name": "Street Style Bun Omelette",
+          "description": "Soft eggs, signature spices, and a buttered bun come together in this classic comfort bite.",
+          "price": "₹485.00",
+          "image_url": null
+        }
+      ],
+      "Sandwiches": [
+        {
+          "name": "Club Sandwich",
+          "description": "A classic sandwich made with toasted bread, cooked chicken, fresh lettuce, juicy tomatoes, and mayonnaise. Served with fries and ketchup.",
+          "price": "₹385.00",
+          "image_url": null
+        },
+        {
+          "name": "Grilled Ham Cheese Sandwich",
+          "description": "A perfectly grilled sandwich with smoky ham and melted cheese layered between toasted bread, finished with a buttery crisp exterior. Served with fries and ketchup.",
+          "price": "₹485.00",
+          "image_url": null
+        },
+        {
+          "name": "Chicken Bacon Sandwich",
+          "description": "Juicy chicken and crispy bacon layered with fresh veggies and creamy sauce in toasted bread. Served with fries and ketchup.",
+          "price": "₹485.00",
+          "image_url": null
+        },
+        {
+          "name": "Chicken Tikka Sandwich",
+          "description": "Spiced chicken tikka pieces layered with fresh veggies and creamy dressing in toasted bread. Served with fries and ketchup.",
+          "price": "₹485.00",
+          "image_url": null
+        }
+      ],
+      "Veg Continental": [
+        {
+          "name": "Hummus Pita Bread",
+          "description": "House-made hummus served with warm, freshly baked pita bread.",
+          "price": "₹475.00",
+          "image_url": null
+        },
+        {
+          "name": "Sesame Honey Chilli Potato",
+          "description": "Crispy potatoes coated in a sweet-spicy honey chilli glaze with roasted sesame.",
+          "price": "₹425.00",
+          "image_url": null
+        },
+        {
+          "name": "Veg Black Bean Bell Pepper Wrap",
+          "description": "Black beans, bell peppers, and fresh vegetables wrapped in a soft tortilla.",
+          "price": "₹405.00",
+          "image_url": null
+        },
+        {
+          "name": "Bruschetta",
+          "description": "Toasted bread topped with fresh tomatoes, herbs, and olive oil. [5 Pieces]",
+          "price": "₹405.00",
+          "image_url": null
+        }
+      ],
+      "Pasta": [
+        {
+          "name": "Veg Lasagna",
+          "description": "Layers of pasta, vegetables, cheese, and rich tomato sauce.",
+          "price": "₹475.00",
+          "image_url": null
+        },
+        {
+          "name": "White Sauce Pasta",
+          "description": null,
+          "price": "₹475.00",
+          "image_url": null
+        },
+        {
+          "name": "Spaghetti Aglio Olio E Peperoncino",
+          "description": "A timeless Italian classic featuring spaghetti, extra virgin olive oil, garlic, and peperoncino.",
+          "price": "₹535.00",
+          "image_url": null
+        },
+        {
+          "name": "Penne Pasta With Sun Dried Tomato",
+          "description": "Classic penne enriched with sun-dried tomatoes and fragrant Mediterranean seasonings.",
+          "price": "₹535.00",
+          "image_url": null
+        },
+        {
+          "name": "Baked Mac And Cheese Pasta",
+          "description": "A comforting classic featuring macaroni, premium cheeses, and a perfectly baked finish.",
+          "price": "₹595.00",
+          "image_url": null
+        },
+        {
+          "name": "Spaghetti Carbonara Pasta",
+          "description": "Traditional carbonara crafted with spaghetti, crispy bacon, and parmesan cheese.",
+          "price": "₹595.00",
+          "image_url": null
+        },
+        {
+          "name": "Creamy White Chicken And Spinach Lasagna",
+          "description": "A comforting Italian classic featuring chicken, spinach, and rich white sauce.",
+          "price": "₹629.00",
+          "image_url": null
+        },
+        {
+          "name": "Baked Ziti Pasta Baked With Sausage",
+          "description": "Oven-baked ziti layered with savoury sausage, rich tomato sauce, and melted cheese.",
+          "price": "₹629.00",
+          "image_url": null
+        },
+        {
+          "name": "Creamy Shrimp Pasta With Sun Dried Tomatoes",
+          "description": "Perfectly cooked pasta enriched with shrimp, sun-dried tomatoes, and parmesan cream.",
+          "price": "₹659.00",
+          "image_url": null
+        }
+      ],
+      "Pizza": [
+        {
+          "name": "Margherita Pizza",
+          "description": "A timeless classic topped with mozzarella, fresh basil, and house-made tomato sauce. Served in six slices [medium].",
+          "price": "₹659.00",
+          "image_url": null
+        },
+        {
+          "name": "Quattro Formaggi",
+          "description": "An indulgent combination of four cheeses layered on a perfectly baked crust. Served in six slices [medium].",
+          "price": "₹659.00",
+          "image_url": null
+        },
+        {
+          "name": "Spicy Corn Pizza",
+          "description": "A delightful combination of sweet corn, mozzarella, and subtle heat on a crisp crust. Served in six slices [medium].",
+          "price": "₹659.00",
+          "image_url": null
+        },
+        {
+          "name": "Paneer Tikka Pizza",
+          "description": "Topped with smoky paneer tikka, mozzarella, and signature Indian spices on a hand-stretched crust. Served in six slices [medium].",
+          "price": "₹659.00",
+          "image_url": null
+        },
+        {
+          "name": "Rainbow Pizza",
+          "description": "Colourful seasonal vegetables paired with mozzarella on a perfectly baked pizza base. Served in six slices [medium].",
+          "price": "₹659.00",
+          "image_url": null
+        },
+        {
+          "name": "Pepperoni Pizza",
+          "description": "Handcrafted pizza loaded with smoky pepperoni and rich mozzarella cheese. Served in six slices [medium].",
+          "price": "₹719.00",
+          "image_url": null
+        },
+        {
+          "name": "Chicken Lover Pizza",
+          "description": "A hearty pizza topped with generous portions of chicken and rich mozzarella. Served in six slices [medium].",
+          "price": "₹719.00",
+          "image_url": null
+        },
+        {
+          "name": "Chicken Tikka Pizza",
+          "description": "A fusion classic featuring smoky chicken tikka, premium mozzarella, and bold Indian flavours. Served in six slices [medium].",
+          "price": "₹719.00",
+          "image_url": null
+        }
+      ],
+      "Burgers": [
+        {
+          "name": "Falafel Burger",
+          "description": "Crispy falafel patty, fresh greens, and house sauce in a toasted bun, served with onion rings, fries and dips.",
+          "price": "₹499.00",
+          "image_url": null
+        },
+        {
+          "name": "Veggie Burger [Big]",
+          "description": "House-crafted vegetable patty topped with fresh vegetables and gourmet sauces, served with onion rings, fries and a dip.",
+          "price": "₹449.00",
+          "image_url": null
+        },
+        {
+          "name": "Chicken Cheese Burger",
+          "description": "A hearty chicken burger finished with melted cheese and gourmet sauces, accompanied by onion rings, fries and a dip.",
+          "price": "₹535.00",
+          "image_url": null
+        },
+        {
+          "name": "Lamb Cheese Burger",
+          "description": "Juicy lamb patty topped with premium cheese and house-made sauces, served with onion rings, fries and a dip.",
+          "price": "₹585.00",
+          "image_url": null
+        },
+        {
+          "name": "Grilled Steak Buffalo Burger",
+          "description": "A hearty burger featuring succulent buffalo steak and gourmet accompaniments, served with onion rings, fries and a dip.",
+          "price": "₹595.00",
+          "image_url": null
+        },
+        {
+          "name": "The Thunder Burger",
+          "description": "Our signature towering burger stacked with premium meats, melted cheese, crisp greens, and house-made sauces, served with onion rings, fries and a dip.",
+          "price": "₹989.00",
+          "image_url": null
+        }
+      ],
+      "Salads": [
+        {
+          "name": "Green Cucumber Salad",
+          "description": "Crisp cucumber slices lightly dressed with fresh lemon juice.",
+          "price": "₹349.00",
+          "image_url": null
+        },
+        {
+          "name": "Veg Caesar Salad",
+          "description": "A timeless Caesar salad featuring crisp greens, parmesan, and house-made dressing.",
+          "price": "₹395.00",
+          "image_url": null
+        },
+        {
+          "name": "Non Veg Caesar Salad",
+          "description": "Classic Caesar salad topped with tender grilled chicken, parmesan, and crunchy croutons.",
+          "price": "₹495.00",
+          "image_url": null
+        },
+        {
+          "name": "Watermelon Feta Salad",
+          "description": "A refreshing combination of watermelon, feta, and garden greens with a delicate dressing.",
+          "price": "₹449.00",
+          "image_url": null
+        },
+        {
+          "name": "Crispy Pork Salad",
+          "description": "Crunchy pork bites balanced with fresh greens and bright citrus notes.",
+          "price": "₹495.00",
+          "image_url": null
+        },
+        {
+          "name": "Crispy Buff Salad",
+          "description": "Tender crispy buffalo paired with fresh greens and a delicate citrus dressing.",
+          "price": "₹495.00",
+          "image_url": null
+        },
+        {
+          "name": "Buff Steak Salad",
+          "description": "Perfectly grilled buffalo steak balanced with fresh greens and vibrant seasonal produce.",
+          "price": "₹539.00",
+          "image_url": null
+        }
+      ],
+      "Mains": [
+        {
+          "name": "Non Veg Thai Curry With Rice",
+          "description": null,
+          "price": "₹659.00",
+          "image_url": null
+        },
+        {
+          "name": "Buttery Lemon Grilled Fish",
+          "description": null,
+          "price": "₹659.00",
+          "image_url": null
+        },
+        {
+          "name": "Pork Ribs With Barbeque Sauce",
+          "description": null,
+          "price": "₹775.00",
+          "image_url": null
+        },
+        {
+          "name": "Pork Curry With Rice",
+          "description": null,
+          "price": "₹659.00",
+          "image_url": null
+        },
+        {
+          "name": "Bacon Wrapped Stuffed Chicken",
+          "description": null,
+          "price": "₹659.00",
+          "image_url": null
+        },
+        {
+          "name": "Garlic Butter Buff Steak And Potato Skillets",
+          "description": null,
+          "price": "₹829.00",
+          "image_url": null
+        }
+      ],
+      "Platters": [
+        {
+          "name": "Super Mezze Platter",
+          "description": "Chef's special. Falafal, veg spring roll, breads, stuffed mushrooms, dips.",
+          "price": "₹675.00",
+          "image_url": null
+        },
+        {
+          "name": "Veg Tandoori Platter",
+          "description": "Paneer Tikka+Mushroom Hara Bhara Kebab+Tandoori Soya Chaap",
+          "price": "₹659.00",
+          "image_url": null
+        },
+        {
+          "name": "Non Veg Tandoori Platter",
+          "description": "Chicken Tikka+Afghani Chicken+Seekh Kebab",
+          "price": "₹899.00",
+          "image_url": null
+        },
+        {
+          "name": "Seafood Platter",
+          "description": "Fish Tikka+Tandoori Prawns+Amritsari Fish Tikka",
+          "price": "₹1,169.00",
+          "image_url": null
+        }
+      ],
+      "Sides and Starters": [
+        {
+          "name": "Papad",
+          "description": null,
+          "price": "₹209.00",
+          "image_url": null
+        },
+        {
+          "name": "Butter Popcorn",
+          "description": null,
+          "price": "₹289.00",
+          "image_url": null
+        },
+        {
+          "name": "Chilli Corn",
+          "description": "Golden corn kernels tossed in a spicy, flavour-packed seasoning blend.",
+          "price": "₹305.00",
+          "image_url": null
+        },
+        {
+          "name": "Chips And Dip",
+          "description": null,
+          "price": "₹305.00",
+          "image_url": null
+        },
+        {
+          "name": "Chaat",
+          "description": null,
+          "price": "₹305.00",
+          "image_url": null
+        },
+        {
+          "name": "Salted Peanut",
+          "description": null,
+          "price": "₹389.00",
+          "image_url": null
+        },
+        {
+          "name": "Crispy Corn",
+          "description": null,
+          "price": "₹345.00",
+          "image_url": null
+        },
+        {
+          "name": "Onion Rings",
+          "description": null,
+          "price": "₹345.00",
+          "image_url": null
+        },
+        {
+          "name": "French Fries",
+          "description": null,
+          "price": "₹449.00",
+          "image_url": null
+        },
+        {
+          "name": "Loaded Nachos",
+          "description": null,
+          "price": "₹495.00",
+          "image_url": null
+        },
+        {
+          "name": "Loaded Fries",
+          "description": null,
+          "price": "₹495.00",
+          "image_url": null
+        },
+        {
+          "name": "Classic Wedges",
+          "description": null,
+          "price": "₹449.00",
+          "image_url": null
+        },
+        {
+          "name": "Crispy Wild Mushroom",
+          "description": null,
+          "price": "₹465.00",
+          "image_url": null
+        },
+        {
+          "name": "Kung Pao Cauliflower",
+          "description": null,
+          "price": "₹465.00",
+          "image_url": null
+        },
+        {
+          "name": "Cottage Cheese Shashlik",
+          "description": null,
+          "price": "₹495.00",
+          "image_url": null
+        },
+        {
+          "name": "Chilli Chicken",
+          "description": null,
+          "price": "₹535.00",
+          "image_url": null
+        },
+        {
+          "name": "Thai Prawns Skewers",
+          "description": null,
+          "price": "₹775.00",
+          "image_url": null
+        },
+        {
+          "name": "Fish Fingers With Tartar Sauce",
+          "description": "Crumbed and marinated fish served with tartar sauce and a crunchy salad.",
+          "price": "₹599.00",
+          "image_url": null
+        },
+        {
+          "name": "Kung Pao Chicken",
+          "description": null,
+          "price": "₹535.00",
+          "image_url": null
+        },
+        {
+          "name": "Chicken Lollipop",
+          "description": null,
+          "price": "₹625.00",
+          "image_url": null
+        },
+        {
+          "name": "Country Style Pork Ribs",
+          "description": null,
+          "price": "₹719.00",
+          "image_url": null
+        },
+        {
+          "name": "Crispy Buffalo Asian Green",
+          "description": null,
+          "price": "₹535.00",
+          "image_url": null
+        },
+        {
+          "name": "Singapore Style Chilli Prawns",
+          "description": null,
+          "price": "₹775.00",
+          "image_url": null
+        },
+        {
+          "name": "Greek Lemon Garlic Chicken",
+          "description": null,
+          "price": "₹535.00",
+          "image_url": null
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Brownie With Ice Cream",
+          "description": "Warm house-made brownie served with vanilla ice cream.",
+          "price": "₹295.00",
+          "image_url": null
+        }
+      ]
+    }
+  },
+  "gmb_reviews": [
+    {
+      "index": 1,
+      "reviewer": "HIS XLNC",
+      "rating": 4,
+      "relative_date": "3 months ago",
+      "text": "From the terrace of this place you can literally look down upon the overhyped Social of Hauz Khas village. It is much better than social in every sense including quality of food and service. Social of hauz khas is just famous coz ranbeer kapoor visited for the shoot of tamasha. Thats all. Else they have zero manners or service ethics. Rahul the manager here is very good (im talking about matchbox) . So do visit and see for yourself. · Food: 3 · Service: 5 · Atmosphere: 4",
+      "owner_response": null
+    },
+    {
+      "index": 2,
+      "reviewer": "Krutarth Rindani",
+      "rating": 4,
+      "relative_date": "2 months ago",
+      "text": "Great rooftop seating to chill with live music at night. They have dance floors as well, though stag entry is not allowed there. · Food: 4 · Service: 4 · Atmosphere: 5",
+      "owner_response": null
+    },
+    {
+      "index": 3,
+      "reviewer": "Cindy Xian",
+      "rating": 5,
+      "relative_date": "5 months ago",
+      "text": "I had a wonderful experience! The hospitality was exceptional from start to finish, and the staff made me feel genuinely welcome. A special thank you to Suzy for her outstanding service—she was friendly, attentive, and went above and beyond to make everything perfect. Her warm attitude and professionalism truly made my visit memorable. Highly recommend this place, and I'll definitely be coming back!",
+      "owner_response": null
+    },
+    {
+      "index": 4,
+      "reviewer": "Vocal Crossroads, Raj N",
+      "rating": 3,
+      "relative_date": "a week ago (New)",
+      "text": "Am a karaoke buff... Drove all the way from Gurgaon just to experience the feel.... My two bits around my impression.... Awesome place for people from North East to get together at .... Now my bit around this, I felt like an outsider the moment I stepped in although there were hardly any guests around... North East ladies were hosting the karaoke session and they seemed busy just singing themselves all through... Which is not the usual karaoke set up... Any ways got my space after some time after I stepped in and said that I wanted to sing.... Hardly much of a crowd around.... Got my fair bit of songs and felt good.... Got to give give stars to the acoustics at the place..... Keep it up ! However once the North East crowd built up I realized that am forgotten now for someone who took initiative to sing when no one was around. Bottomline, the hosts being from North East are only focused on North East guests... One needs to seriously introspect on this... But if business is good otherwise I have no complaints. God bless and all the very best. Was good interacting with the owner of the place on chat. Best wishes ! · Service: 4 · Atmosphere: 4",
+      "owner_response": null
+    },
+    {
+      "index": 5,
+      "reviewer": "ZOO23028 MOINEE BORO",
+      "rating": 5,
+      "relative_date": "a month ago",
+      "text": "The food at Matchbox, Hauz Khas, was absolutely delicious! 😍✨ Everything was so flavourful, well-presented, and satisfying, they even gave free brownies 🫰🏻🙂↕️.Definitely a great place to enjoy good food with amazing vibes. Highly recommend! ❤️🍽️",
+      "owner_response": null
+    },
+    {
+      "index": 6,
+      "reviewer": "Manisha Sharma",
+      "rating": 2,
+      "relative_date": "2 weeks ago (New)",
+      "text": "The food is below average and the prices are touching the sky. We paid 6500/+ for just a few items which were tasteless and not even what we had ordered. We ordered a mezze platter, we were given a veg platter and then they refused to change it. The music was too loud to even talk to each other. I really don't understand this concept of loud music in an open sitting area which is supposed to be soothing and relaxing. The terrace is the potential to be a great place but a lot has to be done.",
+      "owner_response": null
+    },
+    {
+      "index": 7,
+      "reviewer": "Pinki Bhati",
+      "rating": 1,
+      "relative_date": "2 weeks ago (New)",
+      "text": "Please, couples should never visit this restaurant. The place itself is good, but the restaurant is very unsafe when it comes to your privacy and security. Anyone can randomly walk in and ask the staff to show CCTV footage of a particular person, and they will show it without your permission or consent. They can literally see who you came with, where you were sitting, what you were wearing, what you were eating or drinking. The same thing happened to me. I visited this restaurant with my boyfriend, and later a random girl came and asked to see my video. The restaurant staff showed her my CCTV footage without my knowledge or permission. She could see who I was with, where I was sitting, what I was wearing and what I was doing. This is a serious privacy and security issue. Imagine anyone coming here and asking to see your personal moments on CCTV. What kind of security is this? There could be many more such cases. Your privacy is not safe here. Avoid this restaurant, especially if you are visiting as a couple. The place is good, but this restaurant's privacy and security standards are extremely disappointing and concerning.",
+      "owner_response": null
+    },
+    {
+      "index": 8,
+      "reviewer": "Amit Kumar",
+      "rating": 3,
+      "relative_date": "3 years ago",
+      "text": "We were here in the evening. We got very good vibes at this place, the atmosphere was great. The small lights were definitely a good touch. The service was very good; the people were kind. The food was not too great, but not bad as well. The only thing we disliked was the music. It was slow rock without any option to have any other type of music being played, but we still insisted enough to play some music of our liking, so, that was good. The singer there made our evening with his beautiful voice and talent with the guitar. Overall a good place.",
+      "owner_response": null
+    },
+    {
+      "index": 9,
+      "reviewer": "Paddy O'Connell",
+      "rating": 5,
+      "relative_date": "a year ago",
+      "text": "Wonderful rooftop bar with an amazing view over park and fantastic at sunset. Friendly service. 8 beers (during late afternoon happy hour) cost around 2600 rupees.",
+      "owner_response": "Response from the owner · a year ago · thank you for your kind words. makes our work worth while and gives us more encouragement."
+    },
+    {
+      "index": 10,
+      "reviewer": "Ringdaiti Difoesa",
+      "rating": 1,
+      "relative_date": "a week ago (New)",
+      "text": "Don’t deserve even a single star also as I had very bad experience last night. For the first time I went there along with my boyfriend and his friend but at the gate three of staff stopped my boyfriend and his friend saying only the guest list are allowed to in, but still they allowed me as I’m also not in the guest list. but, not my boyfriend this is how they run business stopping a customer. Very disappointed also they allowed another people infront of us , very rude behaviour and mismanagement at the door · Service: 1",
+      "owner_response": null
+    },
+    {
+      "index": 11,
+      "reviewer": "Neerav Gamer",
+      "rating": 5,
+      "relative_date": "3 months ago",
+      "text": "Best place where night comes alive Even they have best crowd very responsible service staff + amazing management kind hearted people of matchbox They have!!! Amazing Dishes Very hygienic Best lake view you can see from there!! Every month they organize new pretty Events that I like to see And they have superb DJ's like dj lion,tripwire, dj drake,dj sam,ruth,is my favorite DJ's and some live singers like Awishkar,raj,atif,bharat they all are friendly guys 😇❤🔥💞 come to matchbox and enjoy the vibe ✨🎶",
+      "owner_response": null
+    },
+    {
+      "index": 12,
+      "reviewer": "Aqmar Samil D.R",
+      "rating": 5,
+      "relative_date": "4 months ago",
+      "text": "Great place to hangout after a long day with friends. The terrace sitting is worth every penny. Great music and views. Music is little louder. Food is decent and of good quantity. Ideal for 3+ people to sit and relax with good drinks and food.",
+      "owner_response": null
+    },
+    {
+      "index": 13,
+      "reviewer": "Not Sure",
+      "rating": 5,
+      "relative_date": "3 months ago",
+      "text": "The best place ever. Totally recommending if you like good music, positive vibes and food 🤍 · Food: 5 · Service: 5 · Atmosphere: 5",
+      "owner_response": null
+    },
+    {
+      "index": 14,
+      "reviewer": "Meghna M",
+      "rating": 3,
+      "relative_date": "2 years ago",
+      "text": "This is a good cafe and restaurant in Hauz Khas. We went for rooftop where they have decorated a bit with live singing. The singer was amazing. The food was fine I mean they can improve the taste. The quantity is also less if compared to price. The drinks and dishes both. The atmosphere is nice, do visit. I would prefer going to less popular cafes there as their food was better. One most important thing: they increased the bill as they thought people get drunk and we won’t figure out. Please do your math before paying the bill. Thanks",
+      "owner_response": null
+    },
+    {
+      "index": 15,
+      "reviewer": "ashutosh verma",
+      "rating": 1,
+      "relative_date": "3 months ago",
+      "text": "1 Star — Absolutely Not Worth It Matchbox Hauz Khas was honestly one of the worst nightlife experiences I’ve had. The place is massively overhyped, and whatever “vibe” they advertise simply isn’t worth the money. The staff/bouncers were extremely rude and unprofessional, the service was disappointing, and the food and drinks were nowhere close to what you expect at these prices. The overall experience felt more like being treated as an inconvenience than as a paying customer. There are plenty of better places in Hauz Khas where you can actually enjoy your evening without dealing with this attitude and paying ridiculous prices. Save your money, save your time, and go somewhere else. I genuinely would not recommend Matchbox to anyone. Especially the guy who has curly hair he Js so rude and arrogant · Food: 1 · Service: 1 · Atmosphere: 1",
+      "owner_response": null
+    },
+    {
+      "index": 16,
+      "reviewer": "vikram saini",
+      "rating": 4,
+      "relative_date": "3 years ago",
+      "text": "This place has a great ambiance with mesmerizing view of the hauz khas lake. This place is situated in the bylanes of hauz khas village. Nearby attractions are hauz khas fort and lake. The village itself is beautiful. Staff here are well trained and friendly. There are two floors and an open dine in area...first floor is designated specially for drinks. Matchbox is also one of my favourites for sports screening and the energy here on match days is amazing. DJ plays awesome tracks and If you are looking for quite conversations, rooftop seating is the best place. I still found it overpriced...you can still have good option under the same price range. However food I feel was not up-to the mark. Didn't order anything else after getting disappointed by their food. They should really work on their taste and Quality. ~ Must try dished - Pork Fry, Pork Ribs, Chicken Lasagna, Chicken Lollypop, Chicken Nuggets, Cocktail. ~ Cost - 2000/- per person with alcohol. ~ Timings - 11 am - 1 am.",
+      "owner_response": null
+    },
+    {
+      "index": 17,
+      "reviewer": "Esther Gaeul",
+      "rating": 5,
+      "relative_date": "5 months ago",
+      "text": "Match box is one of the best place I have ever been to. You don't only feel secure but you also enjoy every bit of it. Everytime I come to matchbox I not only enjoy but I'm treated so well that it almost feel like home. I would also like to give shout out to Theja and Suzy for their support and hospitality. They are the most efficient and professional staff members. · Food: 5 · Service: 5 · Atmosphere: 5",
+      "owner_response": null
+    },
+    {
+      "index": 18,
+      "reviewer": "Shahid Wani",
+      "rating": 5,
+      "relative_date": "6 months ago",
+      "text": "Amazing atmosphere, great music, and the vibe was perfect for a night out. The staff was friendly and attentive, drinks were well-made, and the food was surprisingly good too. Loved the ambience — not too loud, but still energetic and fun. Definitely one of the best places to chill with friends and unwind after a long week. Will be visiting again soon! · Food: 5 · Service: 5 · Atmosphere: 5",
+      "owner_response": null
+    },
+    {
+      "index": 19,
+      "reviewer": "khampa Hishey",
+      "rating": 5,
+      "relative_date": "2 months ago",
+      "text": "Good place to chill n make good memories. Staff there are very helpful.",
+      "owner_response": null
+    },
+    {
+      "index": 20,
+      "reviewer": "Vineet Das",
+      "rating": 2,
+      "relative_date": "3 weeks ago (New)",
+      "text": "The vibe of the place was good, live music and all but we ordered two gin tonics one 30 and one 60 and they charged us 2500 for that like 1800 for Bombay saphire only like they charged for the whole bottle. This is not fair",
+      "owner_response": null
+    },
+    {
+      "index": 21,
+      "reviewer": "TheProfiPhotography",
+      "rating": 5,
+      "relative_date": "3 years ago",
+      "text": "Hello I am there with my friends for dinner and we really enjoyed it they have very amazing ambience with yummy food and chilled drinks and amazing cocktail. …",
+      "owner_response": null
+    },
+    {
+      "index": 22,
+      "reviewer": "Shano",
+      "rating": 5,
+      "relative_date": "5 months ago",
+      "text": "Matchbox is the best place in whole Delhi. Best place to hangout , Have fun , dinner, chill. The ambience is amazing and staff too. Very friendly and helpful. Specially Rahul and Suzy are just lovely people. Would love to come here always. Without a doubt.",
+      "owner_response": null
+    },
+    {
+      "index": 23,
+      "reviewer": "Sangty Thapa",
+      "rating": 5,
+      "relative_date": "a year ago",
+      "text": "It was my first time at Matchbox and girl, it didn’t disappointed me. The atmosphere was great and I’d like to visit this place again.. it felt like home seeing so many Northeasterners🩵 And the DJ was marvelous cuz that didn’t made me feel bored. See you again Matchbox …",
+      "owner_response": null
+    },
+    {
+      "index": 24,
+      "reviewer": "Nitin Bhola",
+      "rating": 5,
+      "relative_date": "2 years ago",
+      "text": "One of the best pubs in town. You shouldn't miss out partying here if visiting Hauz Khas Village. The ambience is great, staff is so friendly and polite, thier cocktails are amazing (reasonably priced) and food is good too. There is DJ on …",
+      "owner_response": null
+    },
+    {
+      "index": 25,
+      "reviewer": "Derick D'souza",
+      "rating": 5,
+      "relative_date": "2 years ago",
+      "text": "The staff was very cooperative. Good food. My cousin had organized a day time party from 12-4 p.m. Good place specially for winter day brunch scene.",
+      "owner_response": null
+    },
+    {
+      "index": 26,
+      "reviewer": "Pratima Rai",
+      "rating": 4,
+      "relative_date": "a year ago",
+      "text": "It’s a nice rooftop place to chill out with your friends and family members to enjoy lively atmosphere with soothing music …",
+      "owner_response": null
+    },
+    {
+      "index": 27,
+      "reviewer": "Ashley",
+      "rating": 5,
+      "relative_date": "Edited 3 years ago",
+      "text": "I went here with my husband for dinner and a drink and it was great! We had a super sweet nice waiter and the food was excellent! I had a chicken burger which was sooooo delicious! The drinks are great too!! Good atmosphere at night!! They …",
+      "owner_response": null
+    },
+    {
+      "index": 28,
+      "reviewer": "Eclipse Family",
+      "rating": 4,
+      "relative_date": "6 months ago",
+      "text": "Walked into Match Box Pub & Grub alone. Stopped at the door. …",
+      "owner_response": null
+    },
+    {
+      "index": 29,
+      "reviewer": "Sanchita Shankar",
+      "rating": 1,
+      "relative_date": "3 months ago",
+      "text": "Terrible service. No respect when talking to customers. We called prior to making the booking, after expressing our intention to book a table for 6 people tonight, we asked if they had different prices for people who paid via dineout or …",
+      "owner_response": null
+    },
+    {
+      "index": 30,
+      "reviewer": "eeshaan ranjan",
+      "rating": 5,
+      "relative_date": "2 years ago",
+      "text": "We visited this place for the first time. The live music and food were really good, but what made our visit most memorable was Mr. Rahul's hospitalilty. He was really courteous and patient while serving us, and he made sure that our food was prepared to our preferences. Five stars for him. Highly recommended.",
+      "owner_response": null
+    }
+  ],
+  "linked_website": {
+    "url": "https://www.instagram.com/MatchboxPub/",
+    "platform": "Instagram",
+    "profile": {
+      "handle": "matchboxpub",
+      "name": "Matchbox Pub",
+      "verified": true,
+      "category": "Pub",
+      "posts_count": 551,
+      "followers_count": 9604,
+      "following_count": 974,
+      "bio": "Pub & Grub\nA New Experience, Every Day\n📍 Hauz Khas Village, 3rd Floor, 9A\n📞 For reservations: +91 9958592663\nmatchboxcollabs@gmail.com"
+    },
+    "social_and_external_links": [
+      {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/MatchboxPub/"
+      },
+      {
+        "label": "Matchbox Stays (The Solace)",
+        "url": "https://airbnb.com/h/matchboxsstaysthesolace"
+      },
+      {
+        "label": "Matchbox Stays (The Tranquil)",
+        "url": "https://airbnb.com/h/matchboxstaysthetranquil"
+      }
+    ],
+    "offerings_and_posts": {
+      "note": "The GMB website link points to Matchbox Pub's Instagram profile rather than a dedicated menu/storefront site, so no structured product catalog or prices are listed on the website itself; story highlights and recent posts/reels are extracted below.",
+      "story_highlights": [
+        "Spotted 🔥",
+        "Bihu 🌸",
+        "❤️🔥",
+        "Holi ‘26 🧡",
+        "Alt Room 🛑",
+        "Halloween 25",
+        "NE Events",
+        "Weekly Gigs",
+        "🎃",
+        "Holi Bash",
+        "Artists"
+      ],
+      "recent_posts_sample": [
+        {
+          "title": "Too lit to quit. 🧯 Only @matchboxpub 📍Hauz Khas Village",
+          "post_url": "https://www.instagram.com/matchboxpub/reel/DgaBFc5TAuY/",
+          "image_url": "https://instagram.fdel26-1.fna.fbcdn.net/v/t51.71878-15/940077475_29350612297939910_3779063519956538916_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjU0ODM4ODE4ODM5MjM0NDIxOTk4OTk2MzM5NzI2MDQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuYiJ9&_nc_ohc=yxf6DFa1kwUQ7kNvwGwcYjv&_nc_oc=Adp0kStdpt99LcNVsLUo0IgNQampomvQYwEpLJCKb9yXIVWZIG4N_aN0j71ztvfzwiM&_nc_zt=23&_nc_ht=instagram.fdel26-1.fna&_nc_gid=Q8m4I6UeEWoihyvot_nMPw&_nc_ss=7bbaf&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQW9gkLWvtM3yO6hcnYKyD0qp87KPEHlRo84-mL9OYhiSQ&oe=6B19674F",
+          "price": null
+        },
+        {
+          "title": "No chill, just party. 🙂↔️🪩 📍Matchbox Pub & Grub, HKV",
+          "post_url": "https://www.instagram.com/matchboxpub/reel/Df4UyiETuco/",
+          "image_url": "https://instagram.fdel26-1.fna.fbcdn.net/v/t51.82787-15/912008152_18644940280006209_7686967044599539613_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzA2NDg5OTc5MzgzOTkxMjE4NjQ0OTQwMjc3MDA2MjA5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExNzkuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=3FH1VTt6vAcQ7kNvwGhad2m&_nc_oc=AdoBYro99b2xtR7_Aeoih2xaUzXEnAs9BsYPwJc3CWsx4CNyY0F7poKf_IAGp0MBeL4&_nc_zt=23&_nc_ht=instagram.fdel26-1.fna&_nc_gid=Q8m4I6UeEWoihyvot_nMPw&_nc_ss=7bbaf&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQX24VYRJ68TnoLQRCHSVZjjH3WDZFy-1Gj1xrgu9dwxeA&oe=6B196E5C",
+          "price": null
+        },
+        {
+          "title": "Photo by Matchbox Pub on December 04, 2026.",
+          "post_url": "https://www.instagram.com/matchboxpub/p/Dghxwn5k94_/",
+          "image_url": "https://instagram.fdel26-2.fna.fbcdn.net/v/t51.82787-15/937957923_18649516225006209_707587541181885580_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDczMDExMjk1NTE5MDMyNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=GHcXCvPWVPQQ7kNvwHyvMbA&_nc_oc=AdqSG-eoxna2ClbXdlA37AhRGA_HvoxkqDOcT9_Fky9ieYuec2DXTfCtrs1KBW4BahA&_nc_zt=23&_nc_ht=instagram.fdel26-2.fna&_nc_gid=Q8m4I6UeEWoihyvot_nMPw&_nc_ss=7bbaf&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQX71E9pVAb-TEH78HDPvfN7qXzGuz4uNwA8nvGL_Y0oAg&oe=6B19717C",
+          "price": null
+        },
+        {
+          "title": "⚡️⚡️⚡️⚡️ 📍MATCHBOX, HKV",
+          "post_url": "https://www.instagram.com/matchboxpub/reel/DgNDiQxzNxF/",
+          "image_url": "https://instagram.fdel26-2.fna.fbcdn.net/v/t51.82787-15/930676719_18647312077006209_7997502614646786702_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODg5OTk4OTQzODMyMzc4MTE4NjQ3MzEyMDc0MDA2MjA5.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuYiJ9&_nc_ohc=T_mGisXGLIwQ7kNvwF1vfYp&_nc_oc=AdqMPMm2lP8n8ErVetvyNwh6zcq4kB3pmLRkSIjbPrl6RnSgmckveiLzOMeTuk9umkk&_nc_zt=23&_nc_ht=instagram.fdel26-2.fna&_nc_gid=Q8m4I6UeEWoihyvot_nMPw&_nc_ss=7bbaf&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQWQtlcYHKrEjRkF6pWQw3zigTvLkFjRcULDJlTqh8ZhaQ&oe=6B198237",
+          "price": null
+        },
+        {
+          "title": "Photo by Matchbox Pub on November 17, 2026.",
+          "post_url": "https://www.instagram.com/matchboxpub/p/Df2F7g9kz5f/",
+          "image_url": "https://instagram.fdel26-1.fna.fbcdn.net/v/t51.82787-15/910383876_18644699383006209_4849268306234266836_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMjQzMzY5NjI0MTcwOTA4Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=-QTjvKajMVgQ7kNvwGp8Foe&_nc_oc=AdrpxfHyreD22qJG5EPPRNBtARh3KsKAOe4G2i0fpNJVj4tGPzDGMKN3uFIF-xpGlBo&_nc_zt=23&_nc_ht=instagram.fdel26-1.fna&_nc_gid=Q8m4I6UeEWoihyvot_nMPw&_nc_ss=7bbaf&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWjqbJd0ZMuXWCz3rSSEuk36Ha-ajRnPhCWHMVHUq_XLA&oe=6B1965C8",
+          "price": null
+        },
+        {
+          "title": "Photo by Matchbox Pub in Bhoirymbong, Ri Bhoi, Meghalaya with @cherryblossomfest.",
+          "post_url": "https://www.instagram.com/matchboxpub/p/Dfwyu9gzFTG/",
+          "image_url": "https://instagram.fdel26-2.fna.fbcdn.net/v/t51.82787-15/904097100_18643992823006209_6794515149788633653_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMDk0NDc5NTk2NjU5MjE5OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=jzhIVoRm38YQ7kNvwG6yBJX&_nc_oc=AdrYJksX1UnUAah6MjoKDXRnWjMoWQoUxtOdgDwzW2tdRKNufyhDYnF7KIx2FrihqL8&_nc_zt=23&_nc_ht=instagram.fdel26-2.fna&_nc_gid=Q8m4I6UeEWoihyvot_nMPw&_nc_ss=7bbaf&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUIguMxxArw54ao2LqRnrbzSQwGGuwiE0VY-i8IS3Ib8A&oe=6B19517D",
+          "price": null
+        }
+      ]
+    }
+  }
+}
